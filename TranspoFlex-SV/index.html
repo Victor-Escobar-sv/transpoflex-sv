@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TranspoFlex SV | Muévete a tu manera</title>
+<meta name="description" content="Solicita transporte de pasajeros o de carga en El Salvador y conoce una cotización estimada antes de enviar tu solicitud.">
+<meta name="theme-color" content="#0D2B4A">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,500;0,700;1,800&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+<a class="skip" href="#solicitar">Ir a solicitar transporte</a>
+<header class="nav">
+  <a href="#inicio" class="brand"><img src="assets/logo.png" alt="TranspoFlex SV"></a>
+  <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#beneficios">Beneficios</a><a href="#contacto">Contacto</a>
+    <a href="#solicitar" class="btn btn-sm" data-cta="nav_solicitar">Solicitar transporte</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="pill">Pasajeros y carga en El Salvador</p>
+      <h1>Muévete a tu manera</h1>
+      <p class="lead">Microbuses y minibuses para tu grupo. Pickups y camioncitos para tu carga. Marca tu ruta en el mapa y conoce el precio estimado antes de solicitar.</p>
+      <div class="actions">
+        <a href="#solicitar" class="btn" data-cta="hero_solicitar">Solicitar transporte</a>
+        <a href="https://wa.me/50372126285" class="btn btn-ghost" target="_blank" rel="noopener" data-cta="hero_whatsapp">Escribir por WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="route" viewBox="0 0 400 300"><path d="M40 250C120 250 90 140 190 150S300 60 360 50"/></svg>
+      <span class="hp-a">A</span><span class="hp-b">B</span>
+      <img src="assets/images/minibus.svg" class="car c1" alt=""><img src="assets/images/pickup.svg" class="car c2" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="servicios" class="sec">
+  <div class="wrap">
+    <h2 class="reveal">Dos formas de moverte</h2>
+    <div class="grid2">
+      <article class="card reveal"><div class="img"><img src="assets/images/microbus.svg" alt="Ilustración de microbús para grupos"></div><div class="body"><h3>Transporte de pasajeros</h3><p>Familias, equipos de trabajo, excursiones y eventos. Microbús o minibús según el tamaño de tu grupo.</p><button class="btn" data-cat="pasajeros" data-cta="card_pasajeros">Solicitar para pasajeros</button></div></article>
+      <article class="card reveal"><div class="img"><img src="assets/images/camioncito.svg" alt="Ilustración de camioncito de carga"></div><div class="body"><h3>Transporte de carga</h3><p>Muebles, electrodomésticos, cajas, mercancía y objetos personales. Pickup o camioncito según tu carga.</p><button class="btn" data-cat="carga" data-cta="card_carga">Solicitar para carga</button></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="como" class="sec light">
+  <div class="wrap">
+    <h2 class="reveal">Cómo funciona</h2>
+    <ol class="steps reveal">
+      <li><span>1</span><h3>Elige el servicio</h3><p>Pasajeros o carga.</p></li>
+      <li><span>2</span><h3>Marca tu ruta</h3><p>Busca origen y destino; calculamos distancia y tiempo por carretera.</p></li>
+      <li><span>3</span><h3>Elige vehículo</h3><p>Compara el precio estimado de cada opción.</p></li>
+      <li><span>4</span><h3>Confirma</h3><p>Recibe tu número de solicitud y coordina por WhatsApp.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="beneficios" class="sec dark">
+  <div class="wrap">
+    <h2 class="reveal">Lo que obtienes</h2>
+    <div class="grid3">
+      <div class="ben reveal"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg><h3>El vehículo que necesitas</h3><p>Opciones distintas para grupos y para carga.</p></div>
+      <div class="ben reveal"><svg viewBox="0 0 24 24"><path d="M3 12V3h9l9 9-9 9-9-9zM7.5 7.5h.01"/></svg><h3>Precio antes de solicitar</h3><p>Cotización estimada según la distancia real de tu ruta.</p></div>
+      <div class="ben reveal"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0zM8 12l3 3 5-6"/></svg><h3>Proceso sencillo</h3><p>Cuatro pasos desde tu teléfono.</p></div>
+      <div class="ben reveal"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-12 7l-6 2 2-6a8 8 0 1 1 16-3z"/></svg><h3>Atención directa</h3><p>Coordinas con una persona por WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="solicitar" class="sec booking">
+  <div class="wrap">
+    <h2>Solicita tu transporte</h2>
+    <p class="sub">Viajes solo de ida. Los precios son estimaciones de demostración.</p>
+    <ol class="progress" aria-label="Progreso de la solicitud"><li class="on">Servicio</li><li>Ruta</li><li>Vehículo</li><li>Confirmar</li></ol>
+    <div class="panel">
+      <div class="step on" data-step="1">
+        <h3>¿Qué necesitas transportar?</h3>
+        <div class="grid2">
+          <button type="button" class="opt" data-cat="pasajeros"><img src="assets/images/microbus.svg" alt=""><b>Pasajeros</b><small>Grupos y familias</small></button>
+          <button type="button" class="opt" data-cat="carga"><img src="assets/images/pickup.svg" alt=""><b>Carga</b><small>Muebles, cajas, mercancía</small></button>
+        </div>
+      </div>
+      <div class="step" data-step="2">
+        <h3>Origen y destino</h3>
+        <div class="route-grid">
+          <div>
+            <label for="origen">Origen (A)</label>
+            <div class="ac"><input id="origen" type="text" placeholder="Ej.: Metrocentro San Salvador" autocomplete="off"><ul class="sug" hidden></ul></div>
+            <label for="destino">Destino (B)</label>
+            <div class="ac"><input id="destino" type="text" placeholder="Ej.: Parque Central Santa Ana" autocomplete="off"><ul class="sug" hidden></ul></div>
+            <p class="hint">Escribe al menos 3 letras y elige una opción de la lista.</p>
+            <div id="routeInfo" class="route-info" aria-live="polite"></div>
+          </div>
+          <div id="map" role="region" aria-label="Mapa de la ruta"></div>
+        </div>
+        <div class="nav-btns"><button type="button" class="btn btn-ghost" data-prev>Atrás</button><button type="button" class="btn" data-next>Elegir vehículo</button></div>
+      </div>
+      <div class="step" data-step="3">
+        <h3>Elige tu vehículo</h3>
+        <div id="vehicles" class="grid2"></div>
+        <div class="fields">
+          <div><label for="fecha">Fecha del viaje</label><input id="fecha" type="date"></div>
+          <div><label for="hora">Hora</label><input id="hora" type="time"></div>
+          <div class="only-p"><label for="pasajeros">Cantidad de pasajeros</label><input id="pasajeros" type="number" min="1" inputmode="numeric"><small id="paxHint"></small></div>
+          <div class="only-c wide"><label for="carga">Describe tu carga</label><textarea id="carga" rows="2" maxlength="300" placeholder="Ej.: 1 refrigeradora y 6 cajas medianas"></textarea></div>
+        </div>
+        <div class="nav-btns"><button type="button" class="btn btn-ghost" data-prev>Atrás</button><button type="button" class="btn" data-next>Continuar</button></div>
+      </div>
+      <div class="step" data-step="4">
+        <h3>Tus datos y confirmación</h3>
+        <div class="fields">
+          <div><label for="nombre">Nombre completo</label><input id="nombre" autocomplete="name" maxlength="80"></div>
+          <div><label for="telefono">Teléfono (8 dígitos)</label><input id="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="7000-0000" maxlength="12"></div>
+          <input id="website" class="hpot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <fieldset class="wide pay"><legend>Método de pago</legend>
+            <label class="radio"><input type="radio" name="pago" value="Efectivo"><span>Efectivo</span></label>
+            <label class="radio"><input type="radio" name="pago" value="Transferencia bancaria"><span>Transferencia bancaria</span></label>
+            <small>El pago se coordina directamente con TranspoFlex SV. No hay cobros en línea.</small></fieldset>
+        </div>
+        <div id="summary" class="summary"></div>
+        <div class="nav-btns"><button type="button" class="btn btn-ghost" data-prev>Atrás</button><button type="button" class="btn" id="enviar">Confirmar solicitud</button></div>
+      </div>
+      <div class="step" data-step="5">
+        <div class="success"><div class="check" aria-hidden="true">✓</div><h3>Solicitud registrada</h3><p>Tu número de solicitud:</p><p class="rid" id="rid"></p>
+          <p>Te confirmaremos disponibilidad y precio final. Envíanos el resumen por WhatsApp para agilizar.</p>
+          <div class="actions center"><a id="waSend" class="btn btn-wa" target="_blank" rel="noopener" data-cta="success_whatsapp">Enviar resumen por WhatsApp</a><button class="btn btn-ghost" id="nueva" type="button">Nueva solicitud</button></div>
+          <p><a id="share" href="#" data-cta="referral">Recomendar TranspoFlex SV a alguien</a></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="confianza" class="sec light">
+  <div class="wrap grid2">
+    <div class="reveal"><h2>Así funciona tu solicitud</h2>
+      <ul class="checks"><li>Ves la ruta, la distancia y el tiempo antes de solicitar.</li><li>El precio es estimado; el precio final se confirma contigo antes del servicio.</li><li>Cada solicitud recibe un número único para darle seguimiento.</li><li>Tus datos solo se usan para coordinar tu viaje y no se publican.</li><li>Pagas en efectivo o por transferencia, sin cobros en línea.</li></ul></div>
+    <div class="note reveal"><h3>Prototipo académico</h3><p>Esta plataforma es el MVP de un proyecto de Emprendimiento Tecnológico. La disponibilidad de vehículos se confirma manualmente por WhatsApp.</p></div>
+  </div>
+</section>
+
+<section id="contacto" class="sec cta-band">
+  <div class="wrap center reveal"><h2>¿Tienes dudas?</h2><p>Atención directa por WhatsApp: <b>+503 7212-6285</b></p>
+    <div class="actions center"><a class="btn btn-wa" href="https://wa.me/50372126285?text=Hola%20TranspoFlex%20SV%2C%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" data-cta="contact_whatsapp">Abrir WhatsApp</a><a href="#solicitar" class="btn btn-light" data-cta="contact_solicitar">Solicitar transporte</a></div></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><img class="foot-logo" src="assets/logo.png" alt="TranspoFlex SV"><p><b>TranspoFlex SV</b><br>Muévete a tu manera</p></div>
+    <nav><a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#solicitar">Solicitar</a><a href="#contacto">Contacto</a></nav>
+    <div><p>WhatsApp: <a href="https://wa.me/50372126285">+503 7212-6285</a></p><p>Redes propuestas: Facebook, Instagram y TikTok (aún sin perfiles publicados).</p></div>
+  </div>
+  <p class="wrap legal">© <span id="year"></span> TranspoFlex SV. Prototipo académico: tarifas y servicios de demostración.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/50372126285" target="_blank" rel="noopener" aria-label="WhatsApp" data-cta="float_whatsapp"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-12 7l-6 2 2-6a8 8 0 1 1 16-3z"/></svg></a>
+<div id="toast" class="toast" role="status" aria-live="assertive"></div>
+
+<script src="assets/vendor/leaflet/leaflet.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>
