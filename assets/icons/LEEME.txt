@@ -1,0 +1,1 @@
+Iconos SVG en línea dentro de index.html (funcionan también al abrir con file://).
